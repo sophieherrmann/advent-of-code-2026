@@ -1,8 +1,6 @@
-mod one;
-mod two;
-mod three;
-pub mod four;
+mod day;
 
-pub use one::run as one;
-pub use two::run as two;
-pub use three::run as three;
+pub use day::one::run as one;
+pub use day::two::run as two;
+pub use day::three::run as three;
+pub use day::four as four;
