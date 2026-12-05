@@ -1,6 +1,6 @@
-use adventofcode::four;
+use adventofcode::five;
 
 
 fn main() {
-    four::part_two();
+    five::part_two();
 }
